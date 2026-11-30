@@ -1,0 +1,8 @@
+{
+  "schema": "namicut.instruction/1",
+  "id": "edit",
+  "version": "1.0.0",
+  "name": "Using Studio starter",
+  "entry": "SKILL.md",
+  "requirements": []
+}

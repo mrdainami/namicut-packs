@@ -1,0 +1,20 @@
+{
+  "schema": "namicut.collection/1",
+  "id": "shorts-method",
+  "version": "1.0.0",
+  "name": "Shorts editing method",
+  "description": "A portable method for shaping short videos.",
+  "items": [
+    {
+      "id": "edit",
+      "kind": "instruction",
+      "version": "1.0.0",
+      "manifest": "skills/edit/instruction.json"
+    }
+  ],
+  "provenance": {
+    "author": "NamiCut",
+    "source": "Bundled original example",
+    "license": "CC0-1.0"
+  }
+}

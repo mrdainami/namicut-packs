@@ -1,0 +1,8 @@
+{
+  "schema": "example.graphics/1",
+  "id": "reference",
+  "version": "1.0.0",
+  "name": "External runtime source",
+  "engine": "example/1",
+  "entry": "source.js"
+}

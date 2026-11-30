@@ -1,0 +1,26 @@
+{
+  "schema": "namicut.collection/1",
+  "id": "studio-starter",
+  "version": "1.0.0",
+  "name": "Studio starter",
+  "description": "An animated focus card and a simple editing guide.",
+  "items": [
+    {
+      "id": "edit",
+      "kind": "instruction",
+      "version": "1.0.0",
+      "manifest": "skills/edit/instruction.json"
+    },
+    {
+      "id": "focus",
+      "kind": "graphic",
+      "version": "1.0.0",
+      "manifest": "graphics/focus/graphic.json"
+    }
+  ],
+  "provenance": {
+    "author": "NamiCut",
+    "source": "Bundled original example",
+    "license": "CC0-1.0"
+  }
+}

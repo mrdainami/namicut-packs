@@ -1,0 +1,15 @@
+{
+  "schema": "namicut.instruction/1",
+  "id": "edit",
+  "version": "1.0.0",
+  "name": "Edit a short",
+  "entry": "SKILL.md",
+  "requirements": [
+    {
+      "id": "generation",
+      "kind": "external",
+      "label": "External video generation: check the provider in your agent.",
+      "required": true
+    }
+  ]
+}

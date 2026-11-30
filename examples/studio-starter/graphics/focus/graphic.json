@@ -1,0 +1,20 @@
+{
+  "schema": "namicut.graphic/1",
+  "id": "focus",
+  "version": "1.0.0",
+  "name": "Focus card",
+  "engine": "hyperframes/1",
+  "entry": "index.html",
+  "width": 1280,
+  "height": 720,
+  "duration": 3000000,
+  "parameters": {},
+  "variables": [],
+  "files": [
+    {
+      "path": "index.html",
+      "bytes": 857,
+      "hash": "729b2b49e726ad5819ecdf782d7566c04ee7108d212a4086be2c72cce4130600"
+    }
+  ]
+}

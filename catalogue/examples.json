@@ -1,0 +1,113 @@
+[
+  {
+    "id": "studio-starter",
+    "name": "Studio starter",
+    "description": "Developer example: an animated focus card and editing guide.",
+    "author": "NamiCut",
+    "version": "1.0.0",
+    "license": "CC0-1.0",
+    "source": "https://github.com/mrdainami/namicut-packs/tree/examples-v1.0.0/examples/studio-starter",
+    "artifact": "https://github.com/mrdainami/namicut-packs/releases/download/examples-v1.0.0/studio-starter.namicutpack",
+    "sha256": "5509fc8f4cadff718e526f3f4f8b630891f9c2414a7be58b6703b0927c58a9d9",
+    "files": [
+      {
+        "path": "LICENSE.txt",
+        "bytes": 147
+      },
+      {
+        "path": "skills/edit/instruction.json",
+        "bytes": 156
+      },
+      {
+        "path": "skills/edit/SKILL.md",
+        "bytes": 363
+      },
+      {
+        "path": "graphics/focus/index.html",
+        "bytes": 857
+      },
+      {
+        "path": "graphics/focus/graphic.json",
+        "bytes": 407
+      },
+      {
+        "path": "collection.json",
+        "bytes": 587
+      }
+    ],
+    "requirements": [],
+    "compatibility": "Editable graphics + instructions"
+  },
+  {
+    "id": "shorts-method",
+    "name": "Shorts editing method",
+    "description": "Developer example: a reusable editing method for your agent.",
+    "author": "NamiCut",
+    "version": "1.0.0",
+    "license": "CC0-1.0",
+    "source": "https://github.com/mrdainami/namicut-packs/tree/examples-v1.0.0/examples/shorts-method",
+    "artifact": "https://github.com/mrdainami/namicut-packs/releases/download/examples-v1.0.0/shorts-method.namicutpack",
+    "sha256": "09795aeb05c2a13f65de438d69a9773438e596816c1a1516c147b41e62f188d8",
+    "files": [
+      {
+        "path": "LICENSE.txt",
+        "bytes": 147
+      },
+      {
+        "path": "skills/edit/instruction.json",
+        "bytes": 148
+      },
+      {
+        "path": "skills/edit/SKILL.md",
+        "bytes": 370
+      },
+      {
+        "path": "collection.json",
+        "bytes": 453
+      }
+    ],
+    "requirements": [],
+    "compatibility": "Instructions for your agent"
+  },
+  {
+    "id": "source-reference",
+    "name": "Source reference example",
+    "description": "Developer example: learn how unsupported sources are handled.",
+    "author": "NamiCut",
+    "version": "1.0.0",
+    "license": "CC0-1.0",
+    "source": "https://github.com/mrdainami/namicut-packs/tree/examples-v1.0.0/examples/source-reference",
+    "artifact": "https://github.com/mrdainami/namicut-packs/releases/download/examples-v1.0.0/source-reference.namicutpack",
+    "sha256": "5a4da72700af3818722bcd2422b516b407f83aabe50c630a4211df9560c86284",
+    "files": [
+      {
+        "path": "LICENSE.txt",
+        "bytes": 147
+      },
+      {
+        "path": "skills/edit/instruction.json",
+        "bytes": 317
+      },
+      {
+        "path": "skills/edit/SKILL.md",
+        "bytes": 456
+      },
+      {
+        "path": "graphics/reference/graphic.json",
+        "bytes": 165
+      },
+      {
+        "path": "graphics/reference/source.js",
+        "bytes": 131
+      },
+      {
+        "path": "collection.json",
+        "bytes": 605
+      }
+    ],
+    "requirements": [
+      "External video generation: check the provider in your agent."
+    ],
+    "compatibility": "Instructions + source requiring adaptation"
+  }
+]
