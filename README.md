@@ -23,4 +23,6 @@ The examples use the [CC0 1.0 dedication](LICENSE.txt). Each example includes a 
 
 ## Share your work
 
-Follow the [collection format](https://github.com/dainami-ai/namicut/blob/main/docs/community-collections.md) and host your collection in your own repository. Include a preview, version, credit and licenses for the fonts and media you distribute. Community listings require separate review.
+Follow the [collection format](https://github.com/dainami-ai/namicut/blob/main/docs/community-collections.md) and share the `.namicutpack` file directly or host it in your own repository. Include a preview, version, credit and licenses for the fonts and media you distribute.
+
+The NamiCut team curates the Community Library. Public submissions are closed. Importing an archive adds it to **My Library** without publishing it.
