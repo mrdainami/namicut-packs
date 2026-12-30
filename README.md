@@ -1,29 +1,26 @@
-# NamiCut packs
+# NamiCut collection examples
 
-Public examples and, later, reusable styles, editable graphics and instructions for NamiCut.
+Looking for something to use in a video? Open **Library → Community** in NamiCut to explore **Styles**, **Assets** and **Skills**. Preview a style and choose **Use this style**. Your downloads appear in **My Library**.
 
-## Current release: developer examples
+[Watch the Library guide](https://namicut.tech/library) · [Make your own style](https://github.com/dainami-ai/namicut/blob/main/docs/make-your-own-style.md)
 
-These three small packs exercise installation and compatibility. They are developer examples, not the finished community-launch collection.
+## Developer examples
 
-| Example | Contents | Purpose |
-| --- | --- | --- |
-| [Studio starter](examples/studio-starter) | One animated Focus card and a short usage guide | Preview, add to a video, reopen and export |
-| [Shorts editing method](examples/shorts-method) | A short, generic editing guide | Instructions-only installation |
-| [Source reference](examples/source-reference) | Instructions plus deliberately unsupported example source | Show external requirements and adaptation needs |
+These examples exercise the portable archive format. NamiCut loads its Community catalogue separately.
 
-Download the `.namicutpack` files from [examples-v1.0.0](https://github.com/mrdainami/namicut-packs/releases/tag/examples-v1.0.0). In a NamiCut build with the Community Library, open **Graphics → My Library → Community → Add archive**, review the contents, choose a library folder and add it. Supported graphics can then be inserted from My Library.
+- [Studio starter](examples/studio-starter) pairs an animated focus card with editing instructions.
+- [Shorts editing method](examples/shorts-method) shows an instructions-only collection.
+- [Source reference](examples/source-reference) includes deliberately unsupported source material to demonstrate external requirements.
 
-## Organization
+## Inspect an archive
 
-- `examples/`: readable source for developer fixtures.
-- `packs/`: future polished launch collections; currently only a folder guide.
-- `catalogue/examples.json`: exact example download URLs, versions, attribution and checksums.
+1. Download a `.namicutpack` from the [examples-v1.0.0 prerelease](https://github.com/mrdainami/namicut-packs/releases/tag/examples-v1.0.0). Compare its SHA-256 digest with [the example catalogue](catalogue/examples.json).
+2. In NamiCut, open **Library → My Library → Connected folders → Add archive**.
+3. Choose the archive and review its files, attribution and requirements. Choose a writable library folder to add the collection.
+4. Open **My Library** to find the imported items. Unsupported source files need adaptation before you can insert them as graphics.
 
-A pack can contain several graphics and instructions. Instructions are plain files for your external agent; installing a pack does not configure KIE, HeyGen or another provider. NamiCut does not execute author installation scripts.
+The examples use the [CC0 1.0 dedication](LICENSE.txt). Each example includes a license file. Instructions are text for an external agent. Importing an archive does not configure providers or run installation scripts.
 
-Creator-owned collections can live in their own repositories. Inclusion in NamiCut's curated catalogue is a separate review step. Personal/private collections can stay in local folders.
+## Share your work
 
-## Licence
-
-These original examples are CC0-1.0; each includes LICENSE.txt. Future collections must declare their own licence and rights to included fonts/media. This repository contains no private NamiCut application source or personal creator workflows.
+Follow the [collection format](https://github.com/dainami-ai/namicut/blob/main/docs/community-collections.md) and host your collection in your own repository. Include a preview, version, credit and licenses for the fonts and media you distribute. Community listings require separate review.
